@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Pits Lubricentro</title>
+</head>
+<body>
+  <main>
+    <h1>Pits Lubricentro</h1>
+
+    <section>
+      <h2>Quiénes somos</h2>
+      <p>Somos un lubricentro de Mendoza dedicado al cuidado de tu vehículo, con lubricantes y repuestos de primera calidad.</p>
+      <p>Desde esta página podés calcular el presupuesto de tu servicio.</p>
+    </section>
+
+    <section>
+      <h2>Nuestros servicios</h2>
+      <p>Estos son algunos de los servicios que ofrecemos:</p>
+      <ul>
+        <li>Cambio de aceite y filtro</li>
+        <li>Alineación y balanceo</li>
+        <li>Lavado, engrase y revisión de frenos</li>
+      </ul>
+      <p>Para calcular tu presupuesto seguí estos pasos:</p>
+      <ol>
+        <li>Escribí tu nombre y la patente.</li>
+        <li>Elegí el servicio y los productos que necesitás.</li>
+        <li>Presioná "Calcular presupuesto".</li>
+      </ol>
+    </section>
+
+    <div class="container">
+      <form id="venta-form">
+        <figure>
+          <img src="auto.jpg" alt="Auto deportivo clásico de color negro estacionado frente a una zona industrial" />
+          <figcaption>Cuidamos tu auto como si fuera nuestro</figcaption>
+        </figure>
+
+        <label for="cliente">Nombre del cliente</label>
+        <input type="text" id="cliente" placeholder="Nombre y apellido" required />
+
+        <label for="patente">Patente</label>
+        <input type="text" id="patente" placeholder="Ej: AB123CD" maxlength="7" required />
+
+        <label for="servicio">Servicio</label>
+        <select id="servicio" required>
+          <option value="">Seleccioná un servicio</option>
+        </select>
+
+        <fieldset>
+          <legend>Productos</legend>
+          <div id="productos-container"></div>
+          <button type="button" id="add-producto">Agregar producto</button>
+        </fieldset>
+
+        <div>
+          <button type="submit">Calcular presupuesto</button>
+          <button type="button" id="clear">Limpiar</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="output" class="output hide"></div>
+  </main>
+
+  <footer>
+    <p>Pits Lubricentro · Sáenz Peña 1542 – Las Heras – Mendoza</p>
+    <p>
+      <a href="https://www.google.com/maps/search/?api=1&query=S%C3%A1enz+Pe%C3%B1a+1542%2C+Las+Heras%2C+Mendoza%2C+Argentina" target="_blank">Cómo llegar (ver mapa)</a> ·
+      <a href="#">Volver arriba</a>
+    </p>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>

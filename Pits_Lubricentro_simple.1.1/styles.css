@@ -1,0 +1,83 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 20px 12px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+main { max-width: 560px; margin: 0 auto; }
+
+h1 { text-align: center; margin: 0 0 20px; }
+h2 { margin: 0 0 8px; color: #b45309; }
+
+section {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
+
+.container {
+  background: #1f2937;
+  color: #f9fafb;
+  border: 1px solid #111827;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+figure { margin: 0 0 10px; text-align: center; }
+figure img { max-width: 100%; border-radius: 8px; }
+figcaption { margin-top: 6px; font-style: italic; }
+
+label { display: block; margin: 10px 0 4px; font-weight: 600; }
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+}
+
+fieldset { margin: 16px 0; padding: 10px 14px; border: 1px solid #6b7280; border-radius: 8px; }
+legend { padding: 0 6px; font-weight: 700; color: #fbbf24; }
+
+.fila-producto { margin-bottom: 10px; }
+
+button {
+  padding: 10px 14px;
+  margin: 4px 4px 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  background: #fbbf24;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { background: #f59e0b; }
+
+#clear { background: #9ca3af; }
+#clear:hover { background: #d1d5db; }
+
+.output {
+  margin-top: 20px;
+  padding: 16px;
+  background: #fff;
+  border: 1px dashed #6b7280;
+  border-radius: 8px;
+}
+.output h3 { text-align: center; margin: 0 0 4px; }
+.output p { margin: 4px 0; }
+.output table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+.output th, .output td { text-align: left; padding: 4px; border-bottom: 1px solid #e5e7eb; }
+.total { font-size: 1.4rem; font-weight: 700; text-align: right; }
+
+footer { margin-top: 24px; text-align: center; font-size: 0.9rem; }
+a { color: #b45309; }
+
+.hide { display: none; }
