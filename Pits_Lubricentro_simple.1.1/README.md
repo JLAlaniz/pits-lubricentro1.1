@@ -4,7 +4,7 @@
 
 **Descripción:** Página web interactiva de un lubricentro. El usuario ingresa su nombre y la patente de su vehículo, elige un servicio y agrega los productos que necesita. La página calcula el total del presupuesto y lo muestra en pantalla. Su objetivo es facilitar el cálculo del costo de un servicio sin errores.
 
-**Autor:** [Tu nombre y apellido]
+**Autor:** José Luis Alaniz
 
 **Fecha de creación:** 09/12/2026
 
